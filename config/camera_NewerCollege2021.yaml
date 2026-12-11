@@ -1,0 +1,16 @@
+# Alphasense cam0, Kalibr pinhole-equidistant (maths institute calibration, 2021-03-31)
+/**:
+  ros__parameters:
+    camera:
+      model: EquidistantCamera
+      width: 720
+      height: 540
+      scale: 1.0
+      fx: 353.83530850045827
+      fy: 353.08084839605925
+      cx: 354.9603638484091
+      cy: 261.96623968254306
+      k1: -0.03908623683636908
+      k2: -0.008364734078508202
+      k3: 0.006865315014140142
+      k4: -0.0022325156415695015
